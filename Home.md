@@ -1,30 +1,63 @@
 # Skills to Gain:
-* Manual Testing
+### Manual Testing Basics
+* SDLC Models
+ * STLC
+ * Agile Model
+   * Scrum
+ * Test Plan
+ * Test Case
+ * Test Scenario
+ * Happy Path Testing
+ * Negative Scenarios Testing
+ * Verification Vs Validation
+ * Bug/Defect Life Cyle
+ * Defect Report
+ * Severity and Priority
+ * Sanity Testing
+ * Retesting
+ * Regression Testing 
+* * * 
+### API Testing Basics 
 * Http Protocol
-* RESTful API
-* 	JSON
-* 	XML
-* 	
+* HTTP Methods
+* HTTP Status Codes
+* HTTP URL
+* Http request path
+* Http request 
+* Http request body 
+* Http response body 
+    * JSON Path
+  * XML
+    * XPATH Path
 * CRUD operations
+* Assertions
 * API Automation:
-* 	Postman/SOAPUI/JMeter
-* 	
+* Postman/SOAPUI/JMeter
+* * *
+### DB abd DB Quetries 	
 * DB Installation 
 * 	via Docker
 * 	SQL Query Practice
-
-* Java Basics,maven/gradle,Selenium
-* Java Script basics,node.js,chai,mocha,cypess
+* * * 
+### Programming, Build and Automation Tools
+* Java Basics,maven/Gradle,Selenium
+* Java Script basics,node.js,chai,mocha,cypress
+### VCS(Version Control systems)
 * Git
 
+### CI/CD/CT
 * Jenkins
 * Groovy Basics
+
+### Load Testing 
 * JMeter
 
+#### OS
 * Linux Basic Command, Basic Shell Scripting
 
+### Other Things
 * Resume Building
 * Preparing For interviews
 
-* Other Important Stuff:
+### Other Important Stuff:
 * 		keepassx
