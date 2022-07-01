@@ -54,7 +54,7 @@
 * Java Script basics,node.js,chai,mocha,cypress
 ### VCS(Version Control systems)
 * Git
-
+* https://medium.com/geekculture/git-practice-for-automation-engineers-f8aa55c26d87
 ### CI/CD/CT
 * Jenkins
 * Groovy Basics
