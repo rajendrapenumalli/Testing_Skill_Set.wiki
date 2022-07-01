@@ -10,9 +10,10 @@
  * Happy Path Testing
  * Negative Scenarios Testing
  * Verification Vs Validation
+ * Severity and Priority
+ * Regression Vs Retesting
  * Bug/Defect Life Cyle
  * Defect Report
- * Severity and Priority
  * Sanity Testing
  * Retesting
  * Regression Testing 
