@@ -18,7 +18,7 @@
  * Regression Testing 
  * Functional Testing, 
  * Integration, 
- * system, 
+ * System, 
  * Sanity/smoke, 
  * Interface(UI), 
  * Regression, 
