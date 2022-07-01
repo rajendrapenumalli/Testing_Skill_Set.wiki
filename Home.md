@@ -16,6 +16,13 @@
  * Sanity Testing
  * Retesting
  * Regression Testing 
+ * Functional Testing, 
+ * Integration, 
+ * system, 
+ * Sanity/smoke, 
+ * Interface(UI), 
+ * Regression, 
+ * Acceptance testing
 * * * 
 ### API Testing Basics 
 * Http Protocol
