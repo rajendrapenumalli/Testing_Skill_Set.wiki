@@ -48,6 +48,7 @@
 * 	via Docker
 * 	SQL Query Practice
 *       https://github.com/rajendrapenumalli/All-About-MySQL-DB/wiki/Sample-My-SQL-DB
+* https://www.mysqltutorial.org/mysql-cheat-sheet.aspx
 * * * 
 ### Programming, Build and Automation Tools
 * Java Basics,maven/Gradle,Selenium
