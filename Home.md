@@ -33,6 +33,7 @@
 * Assertions
 * API Automation:
 * Postman/SOAPUI/JMeter
+* Reference: https://github.com/rajendrapenumalli/API_Automation_Notes/wiki
 * * *
 ### DB abd DB Quetries 	
 * DB Installation 
