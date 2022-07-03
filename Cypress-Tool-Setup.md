@@ -31,7 +31,9 @@
 ### Installing Cypress: 
 npm install cypress --save-dev
 ### Running Tests
-npx cypress open
+npx cypress open    (From Cypress App)
+### Running Tests
+npx cypress run
 
 ### Directory Structure:
 
