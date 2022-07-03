@@ -20,3 +20,12 @@
 * If a newly introduced functionality is not able to fulfill the requirements then Sanity Test is declared as Failed
 
 ### Planning- Sanity Test:
+
+### Main Features of Sanity Testing
+* Sanity testing is unscripted
+* It works once regression testing is completed
+* This testing process is undocumented
+* Enabled quick testing and speedy assessment
+* The narrow testing approach where limited functionalities are thoroughly examined
+* Sanity testing is not automated and should be performed manually
+* It only operates on functions that have been changed or aren’t working properly
