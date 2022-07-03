@@ -9,13 +9,13 @@
 * Real-Time Reloads
 * Built-in parallelization and load balancing
 
-### Cypress Prerequisites
-
 ### Limitations
 * Javascript and typescript are currently supported. Other languages are not supported yet.
 * Using multiple tabs for test execution.
 * Tests are executed one browser at a time.
 * Limited support with iframes. Cypress iframe plugin.
+
+## Cypress Prerequisites
 
 ### Install Node.js
 * curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
