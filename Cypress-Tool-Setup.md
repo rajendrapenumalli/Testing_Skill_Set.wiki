@@ -58,3 +58,4 @@ npx cypress run
 
 #### Test Apps
 * http://uitestingplayground.com/
+* https://www.demoblaze.com/index.html
