@@ -30,3 +30,6 @@
 * The narrow testing approach where limited functionalities are thoroughly examined
 * Sanity testing is not automated and should be performed manually
 * It only operates on functions that have been changed or aren’t working properly
+
+### References:
+1. https://medium.com/impactqa/guide-to-sanity-testing-definition-process-and-features-c673fdd7fea1
