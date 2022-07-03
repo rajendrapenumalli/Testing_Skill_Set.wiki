@@ -52,3 +52,4 @@ npx cypress open
 * https://medium.com/geekculture/how-to-install-node-js-by-nvm-61addf4ab1ba
 * https://docs.cypress.io/guides/core-concepts/introduction-to-cypress#What-you-ll-learn
 * https://medium.com/nerd-for-tech/automate-e2e-ui-tests-with-cypress-framework-afc46f59f2f4
+* https://medium.com/tech-learn-share/getting-started-with-awesome-cypress-automation-framework-4b0240a73932
