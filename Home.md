@@ -41,7 +41,10 @@
 * Assertions
 * API Automation:
 * Postman/SOAPUI/JMeter
-* Reference: https://github.com/rajendrapenumalli/API_Automation_Notes/wiki
+* Reference: 
+* https://github.com/rajendrapenumalli/API_Automation_Notes/wiki
+### Demo API For testing
+* https://restful-booker.herokuapp.com/apidoc/index.html
 * * *
 ### DB abd DB Quetries 	
 * DB Installation 
