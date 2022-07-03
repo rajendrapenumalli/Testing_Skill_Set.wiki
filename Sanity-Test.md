@@ -3,13 +3,14 @@
 * It must be performed in less time and with fewer test cases, concentrating just on the most important features.
 * Determines if the app is designed to meet the demands of the end-users/customer.
 
-**Purpose**
+### **Purpose**
 * To test if the software continues to function properly after making modest code modifications
 * It assists in determining whether newly added functionality is meeting the set requirements.
 * Could be of type formal or informal testing
 * Could be done by Dev team or Test team
 
-**Extry Criteria:*** Will be performed after the software product has passed the smoke test
+### **Extry Criteria:*** 
+* Will be performed after the software product has passed the smoke test
 * Considered an early form of software testing. 
 
 ### If Sanity Test Passed Then:
