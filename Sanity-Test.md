@@ -18,3 +18,5 @@
 
 ### If Sanity Test Failed Then:
 * If a newly introduced functionality is not able to fulfill the requirements then Sanity Test is declared as Failed
+
+### Planning- Sanity Test:
