@@ -20,6 +20,7 @@
 * If a newly introduced functionality is not able to fulfill the requirements then Sanity Test is declared as Failed
 
 ### Planning- Sanity Test:
+![Planning Sanity Test](https://github.com/rajendrapenumalli/Testing_Skill_Set/blob/main/Sanity_test_plan.jpeg)
 
 ### Main Features of Sanity Testing
 * Sanity testing is unscripted
