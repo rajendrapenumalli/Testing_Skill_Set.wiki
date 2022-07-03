@@ -9,7 +9,7 @@
 * Could be of type formal or informal testing
 * Could be done by Dev team or Test team
 
-### **Extry Criteria:*** 
+### **Extry Criteria:**
 * Will be performed after the software product has passed the smoke test
 * Considered an early form of software testing. 
 
