@@ -9,9 +9,11 @@
 * nvm use <version> // use the specific version
 * nvm use --lts //use the LTS version
 * nvm use node //use the latest version
-### Cypress Tool Setup 
 
-
+### Installing Cypress: 
+npm install cypress --save-dev
+### Running Tests
+npx cypress open
 
 
 
@@ -19,4 +21,5 @@
 
 
 References:
-https://medium.com/geekculture/how-to-install-node-js-by-nvm-61addf4ab1ba
+* https://medium.com/geekculture/how-to-install-node-js-by-nvm-61addf4ab1ba
+* https://medium.com/nerd-for-tech/automate-e2e-ui-tests-with-cypress-framework-afc46f59f2f4
