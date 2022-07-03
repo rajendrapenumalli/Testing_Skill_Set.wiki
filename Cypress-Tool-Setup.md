@@ -1,3 +1,14 @@
+### About Cypress
+* Cypress is a UI Test Automation Tool developed to write Javascript for authoring End-to-End tests, Integration tests, and Unit tests. While running your tests locally or in CI, Cypress provides a dashboard service that is quite handy. Build on top of the Mocha Framework.
+
+### Features of Cypress
+* Cypress network control.
+* API testing capabilities.
+* Time Travel
+* Automatic waiting
+* Real-Time Reloads
+* Built-in parallelization and load balancing
+
 ### Cypress Prerequisites
 
 ### Limitations
