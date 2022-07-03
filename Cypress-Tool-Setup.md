@@ -1,5 +1,12 @@
 ### Cypress Prerequisites
-1. Install Node.js
+
+### Limitations
+* Javascript and typescript are currently supported. Other languages are not supported yet.
+* Using multiple tabs for test execution.
+* Tests are executed one browser at a time.
+* Limited support with iframes. Cypress iframe plugin.
+
+### Install Node.js
 * curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
 * nvm --version
 * nvm list-remote # or nvm ls-remote
@@ -26,8 +33,11 @@ npx cypress open
 *  |--> /utils - extra utility files to be used throughout
 *  |--> /config - environment configuration JSON files to extend/override the base cypress.json file - not all teams did this but it's another approach
 
+### Writing a Test File
+* touch {your_project}/cypress/tests/ex_spec.js
 
 
 ### References:
 * https://medium.com/geekculture/how-to-install-node-js-by-nvm-61addf4ab1ba
+* https://docs.cypress.io/guides/core-concepts/introduction-to-cypress#What-you-ll-learn
 * https://medium.com/nerd-for-tech/automate-e2e-ui-tests-with-cypress-framework-afc46f59f2f4
