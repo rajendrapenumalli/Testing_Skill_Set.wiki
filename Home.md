@@ -43,8 +43,10 @@
 * Postman/SOAPUI/JMeter
 * Reference: 
 * https://github.com/rajendrapenumalli/API_Automation_Notes/wiki
+
 ### Demo API For testing
 * https://restful-booker.herokuapp.com/apidoc/index.html
+* [https://github.com/rajendrapenumalli/Testing_Skill_Set/blob/main/30_Days_of_API_TestingV2.pdf](30 Days Of API Testing)
 * * *
 ### DB abd DB Quetries 	
 * DB Installation 
