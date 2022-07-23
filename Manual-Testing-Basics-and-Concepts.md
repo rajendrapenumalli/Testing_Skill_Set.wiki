@@ -4,6 +4,15 @@
   - Waterfall model
   - Iterative and Incremental model
   - Agile Model
+    - Product Owner
+    - Product Backlog
+    - Scrum Master
+    - Sprint
+    - Sprint Planning
+    - Sprint Backlog    
+    - Daily Standup Meeting
+    - Story point
+    - Retrospective Meeting
 * Test Plan
 * Test Strategy
 * Test Design
