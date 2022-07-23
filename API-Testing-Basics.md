@@ -5,6 +5,16 @@ Any automation tests, regardless of framework or type follow a similar format:
 - Act
 - Assert.
 
+### API Mantra
+#### EMBRACE
+* E - Endpoint
+* M - Method
+* B - Boday
+* R - Request and Response Headers
+* A - Authorisation
+* C - 
+* E -Execution Time
+
 ### API Testing Basics 
 * Http Protocol
 * HTTP Methods
@@ -18,6 +28,8 @@ Any automation tests, regardless of framework or type follow a similar format:
   * XML
     * XPATH Path
 * CRUD operations
+* SLA
+* 
 * Assertions
 * API Automation:
 * Postman/SOAPUI/JMeter
