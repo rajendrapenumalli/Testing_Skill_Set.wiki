@@ -22,7 +22,7 @@
   - Sign Off Testcases
   - Signoff Testing 
 * Test Design
-  * Test Case Generation Techniques
+  * Test Case Generation/Testing Techniques
     - Boundary Value Analysis (BVA)
     - Equivalence Class Partitioning
     - Decision Table based testing.
