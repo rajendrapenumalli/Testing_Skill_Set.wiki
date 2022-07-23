@@ -3,14 +3,17 @@
 3.  Jenkins
     - Jenkins file
 4.  Containers
+4.  JFrog
 5.  OSS
 6.  Vault
-7.  Consol
+7.  Consul
 8.  Ansible
 9.  Terraform
-10. AWS Cloud Watch
+10. AWS Cloud Watch Logs Grepping
+11. Auto Scaling
    - EC2-ASG
    - Fargate- Container Orchestration
+     - Scale Configuration
    - Kubernetes-Container Orchestration
 11. Yaml format
 
