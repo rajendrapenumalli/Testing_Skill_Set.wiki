@@ -15,5 +15,7 @@
    - Fargate- Container Orchestration
      - Scale Configuration
    - Kubernetes-Container Orchestration
-11. Yaml format
+12. Yaml format
+13. OTEL
+
 
