@@ -14,7 +14,10 @@
     - Story point
     - Retrospective Meeting
 * Test Plan
-* Test Strategy
+  - Types of Testing   
+  - Test Strategy
+  - Scope of Testing
+  - Entry and Exit Criteria
 * Test Design
   * Test Case Generation Techniques
     - Boundary Value Analysis (BVA)
