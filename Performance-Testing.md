@@ -6,3 +6,10 @@
 * It analyzes how the system will function under sudden traffic spikes.
 * **5.Soak testing:** 
 * A type of elongated load testing in which the application is examined for long-term consequences such as memory leaks, storage issues, and so on. Soak testing might range anything from a few minutes to several hours.
+
+### Performance testing metrics
+* Response Time — How long does it take to send and receive a request?
+* Wait Time — What is the waiting time for receiving the first byte after the request is sent?
+* Peak Response Time — What’s the longest time taken to fulfill a request?
+* Error Rate — What percentage of requests result in error comparison?
+* CPU Utilization — How long does it take the CPU to process requests?
