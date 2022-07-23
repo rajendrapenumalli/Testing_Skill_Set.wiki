@@ -29,7 +29,8 @@ Any automation tests, regardless of framework or type follow a similar format:
     * XPATH Path
 * CRUD operations
 * SLA
-* 
+* API Documentation
+* Challenges in API Testing
 * Assertions
 * API Automation:
 * Postman/SOAPUI/JMeter
