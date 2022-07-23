@@ -18,6 +18,9 @@
   - Test Strategy
   - Scope of Testing
   - Entry and Exit Criteria
+  - Suspension and Resumption Criteria
+  - Sign Off Testcases
+  - Signoff Testing 
 * Test Design
   * Test Case Generation Techniques
     - Boundary Value Analysis (BVA)
