@@ -1,10 +1,18 @@
 ### Manual Testing Basics and Concepts
 * Software development cycle models
 * Software Test Life Cycle
+  - Waterfall model
+  - Iterative and Incremental model
+  - Agile Model
 * Test Plan
 * Test Strategy
 * Test Design
   * Test Case Generation Techniques
+    - Boundary Value Analysis (BVA)
+    - Equivalence Class Partitioning
+    - Decision Table based testing.
+    - State Transition
+    - Error Guessing
   * Test Conditions
   * Test Case
 * Test Coverage
