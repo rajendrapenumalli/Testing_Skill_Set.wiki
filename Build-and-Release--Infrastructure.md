@@ -5,21 +5,22 @@
     - Groovy Scripting
     - Grade
 4.  Jfrog
-5.  OSS
-6.  Vault
-7.  Consul
-8.  Ansible
-9.  Terraform
-10. AWS Cloud Watch Logs Grepping
-11. Auto Scaling
+5. Amazon Elastic Container Registry (ECR)
+6.  OSS
+7.  Vault
+8.  Consul
+9.  Ansible
+10.  Terraform
+11. AWS Cloud Watch Logs Grepping
+12. Auto Scaling
      - EC2-ASG
      - Fargate- Container Orchestration
      - Scale Configuration
      - Kubernetes-Container Orchestration
-12. Yaml format
-13. OTEL
-14. Release management
-15. Deployment
-16. Monitoring
-17. Support    
+13. Yaml format
+14. OTEL
+15. Release management
+16. Deployment-Dev Ops
+17. Monitoring
+18. Support    
 
