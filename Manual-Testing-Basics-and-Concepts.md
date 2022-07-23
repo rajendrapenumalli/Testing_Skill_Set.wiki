@@ -16,6 +16,11 @@
   * Test Conditions
   * Test Case
 * Test Coverage
+* Different Test Levels
+  - Smoke Testing
+  - Sanity Testing
+  - Retesting
+  - Regression Testing
 * Traceability Matrix
 * Defect/Bug life cycle
 * Bug
