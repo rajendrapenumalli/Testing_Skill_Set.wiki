@@ -1,4 +1,7 @@
 ### API Testing Basics
+#### 1. Arrange, Act, and Assert
+Any automation tests, regardless of framework or type follow a similar format: Arrange, Act, and Assert.
+
 ### API Testing Basics 
 * Http Protocol
 * HTTP Methods
