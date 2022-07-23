@@ -16,5 +16,8 @@
      - Kubernetes-Container Orchestration
 12. Yaml format
 13. OTEL
-
+14. Release management
+15. Deployment
+16. Monitoring
+17. Support    
 
